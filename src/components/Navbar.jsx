@@ -18,7 +18,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 30) {
+      if (window.scrollY > 36) {
         setIsScrolled(true);
       } else {
         setIsScrolled(false);
@@ -57,10 +57,10 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
+        className={`fixed left-0 w-full z-50 transition-all duration-500 ${
           isScrolled 
-            ? 'py-3 bg-white/85 backdrop-blur-md border-b border-coffee/10 shadow-md' 
-            : 'py-5 bg-transparent border-b border-transparent'
+            ? 'top-0 py-3 bg-white/85 backdrop-blur-md border-b border-coffee/10 shadow-md' 
+            : 'top-9 py-5 bg-transparent border-b border-transparent'
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">

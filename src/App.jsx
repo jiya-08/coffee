@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import AnnouncementBar from './components/AnnouncementBar';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
@@ -18,8 +19,9 @@ function App() {
   return (
     <Router>
       <div className="flex flex-col min-h-screen bg-white text-coffee font-poppins selection:bg-gold selection:text-white">
+        <AnnouncementBar />
         <Navbar />
-        <main className="flex-grow pt-20">
+        <main className="flex-grow pt-[116px]">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/shop" element={<Shop />} />
