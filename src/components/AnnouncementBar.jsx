@@ -43,7 +43,7 @@ export default function AnnouncementBar() {
 
   return (
     <div 
-      className="bg-[#3B2418] text-[#FFF9F5] h-9 w-full fixed top-0 left-0 z-[60] border-b border-[#C9A227]/10 flex items-center justify-between px-4 md:px-8 select-none"
+      className="bg-[#3B2418] text-[#FFF9F5] h-9 w-full absolute top-0 left-0 z-[60] border-b border-[#C9A227]/10 flex items-center justify-between px-4 md:px-8 select-none"
       onMouseEnter={() => setIsPlaying(false)}
       onMouseLeave={() => setIsPlaying(true)}
     >
