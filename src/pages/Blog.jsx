@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, User, Clock, ArrowRight } from 'lucide-react';
+import { Calendar, User, Clock, ArrowRight, Sparkles } from 'lucide-react';
 
 export default function Blog() {
   const articles = [
@@ -25,7 +25,7 @@ export default function Blog() {
     },
     {
       id: 3,
-      title: 'The Third Wave: A History of Specialty Cafes',
+      title: 'The Three Waves of Coffee: A Modern History',
       category: 'Coffee Culture',
       date: 'May 28, 2026',
       author: 'Aiden Vance',
@@ -49,11 +49,11 @@ export default function Blog() {
     <div className="py-12 max-w-7xl mx-auto px-6">
       
       {/* Header */}
-      <div className="text-center mb-16">
-        <span className="text-xs uppercase tracking-widest text-gold font-semibold">Coffee Chronicles</span>
-        <h1 className="font-playfair text-4xl md:text-6xl font-bold mt-2 text-cream">The Cosmic Blog</h1>
-        <div className="w-16 h-0.5 bg-gold mx-auto mt-4" />
-        <p className="text-sm text-cream/60 mt-4 max-w-md mx-auto leading-relaxed">
+      <div className="text-center mb-16 relative">
+        <span className="text-xs uppercase tracking-widest text-[#C9A227] font-bold">Coffee Chronicles</span>
+        <h1 className="font-playfair text-4xl md:text-6xl font-black mt-2 text-coffee">The Cosmic Blog</h1>
+        <div className="w-16 h-0.5 bg-[#C9A227] mx-auto mt-4" />
+        <p className="text-sm text-coffee/60 mt-4 max-w-md mx-auto leading-relaxed">
           Essays on roasting science, farming micro-lots, and barista craftsmanship compiled by our roasting house.
         </p>
       </div>
@@ -63,7 +63,7 @@ export default function Blog() {
         {articles.map((art) => (
           <article
             key={art.id}
-            className="group bg-[#1A1A1A] border border-gold/10 rounded-2xl overflow-hidden shadow-lg hover:border-gold/30 transition-all duration-500 flex flex-col justify-between"
+            className="group bg-cream border border-coffee/5 rounded-2xl overflow-hidden shadow-sm hover:border-[#D91F1F]/20 hover:shadow-lg transition-all duration-500 flex flex-col justify-between"
           >
             {/* Image banner */}
             <div className="h-64 overflow-hidden bg-black relative">
@@ -72,7 +72,7 @@ export default function Blog() {
                 alt={art.title}
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />
-              <span className="absolute top-4 left-4 bg-gold text-darkbg text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md z-10">
+              <span className="absolute top-4 left-4 bg-[#C9A227] text-[#3B2418] text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md z-10">
                 {art.category}
               </span>
             </div>
@@ -81,35 +81,35 @@ export default function Blog() {
             <div className="p-6 md:p-8 flex flex-col flex-grow justify-between space-y-4">
               <div>
                 {/* Meta details */}
-                <div className="flex flex-wrap gap-4 text-[10px] text-cream/45 uppercase tracking-widest font-semibold">
+                <div className="flex flex-wrap gap-4 text-[10px] text-coffee/50 uppercase tracking-widest font-semibold">
                   <span className="flex items-center">
-                    <Calendar className="w-3.5 h-3.5 text-gold mr-1" />
+                    <Calendar className="w-3.5 h-3.5 text-[#C9A227] mr-1" />
                     {art.date}
                   </span>
                   <span className="flex items-center">
-                    <User className="w-3.5 h-3.5 text-gold mr-1" />
+                    <User className="w-3.5 h-3.5 text-[#C9A227] mr-1" />
                     By {art.author}
                   </span>
                   <span className="flex items-center">
-                    <Clock className="w-3.5 h-3.5 text-gold mr-1" />
+                    <Clock className="w-3.5 h-3.5 text-[#C9A227] mr-1" />
                     {art.readTime}
                   </span>
                 </div>
 
                 {/* Title */}
-                <h3 className="font-playfair text-xl md:text-2xl font-bold text-cream mt-3 group-hover:text-gold transition-colors duration-300">
+                <h3 className="font-playfair text-xl md:text-2xl font-bold text-coffee mt-3 group-hover:text-[#D91F1F] transition-colors duration-300">
                   {art.title}
                 </h3>
 
                 {/* Excerpt */}
-                <p className="text-xs text-cream/70 leading-relaxed mt-3">
+                <p className="text-xs text-coffee/70 leading-relaxed mt-3">
                   {art.excerpt}
                 </p>
               </div>
 
               {/* Action CTA */}
-              <div className="pt-2 flex justify-start border-t border-gold/5 mt-4">
-                <button className="text-[10px] uppercase tracking-widest text-gold font-bold flex items-center group-hover:text-white transition-colors duration-300">
+              <div className="pt-2 flex justify-start border-t border-coffee/10 mt-4">
+                <button className="text-[10px] uppercase tracking-widest text-coffee/80 font-bold flex items-center group-hover:text-[#D91F1F] transition-colors duration-300">
                   <span>Read Article</span>
                   <ArrowRight className="w-4 h-4 ml-1.5 transition-transform group-hover:translate-x-1" />
                 </button>
